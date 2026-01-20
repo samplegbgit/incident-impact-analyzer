@@ -1,0 +1,9 @@
+{
+  "api-gateway": ["auth-service", "order-service"],
+  "auth-service": ["user-db"],
+  "order-service": ["payment-service", "inventory-service"],
+  "payment-service": ["bank-api"],
+  "inventory-service": [],
+  "user-db": [],
+  "bank-api": []
+}
